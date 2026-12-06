@@ -1,0 +1,7 @@
+data/raw/
+data/processed/akas_small.tsv
+data/processed/basics_small.tsv
+data/processed/netflix_norm.txt
+data/processed/step2.log
+__pycache__/
+.DS_Store
