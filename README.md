@@ -2,7 +2,7 @@
 
 Indonesians are known for loving Korean dramas. This project tests that reputation with five years of Netflix's official weekly Top 10 charts (94 countries, July 2021 to November 2026), then uses IMDb episode ratings to check a second popular belief: that K-drama endings are always disappointing.
 
-**Live dashboard:** https://garzetta.github.io/netflix-kdrama-indonesia/
+**Live dashboard:** https://garzetta.github.io/netflix-kdrama-indo-analysis/
 
 ## Key findings
 
